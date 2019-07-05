@@ -11,5 +11,5 @@ Now that the bot is in your server, lets begin setting your servers active city 
 **State:** `$set-state georgia` - Sets your servers active state to "Georgia".<br><br>
 Now we need to set the admin role for using PokeCloud. Without this role, users can NOT use any data creation commands. The role name must be typed EXACTLY how it is in your servers roles (case sensitive) without the @ symbol.<br>
 **Admin Role:** `$set-admin-role Admin Team` - Sets your servers bot admin role to "@Admin Team"<br><br>
-Now that the role is set, you can grant it to users by using the command below.
+Now that the role is set, you can grant it to users by using the command below.<br>
 **Grant Admin Role:** `$grant-admin-role @username` - Grants your servers bot admin role to the tagged user.
