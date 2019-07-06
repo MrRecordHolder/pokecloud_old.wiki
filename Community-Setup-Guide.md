@@ -3,10 +3,10 @@
 This guide will help you get your community up and running using the bot in your Discord server. Features are built with customization to each server it's in so it gives the server owner a sense of control and power along with admin team. 
 
 ### Inviting PokeCloud
-Join the Discord [here](https://discord.gg/2st78mT) to invite the bot to your server. PokeCloud will create 2 channels upon joining your server. The channels will be at the very top of your channels list. Feel free to move them where ever you want them but be sure PokeCloud has `read` and `send` message permissions.
+Join the Discord [here](https://discord.gg/2st78mT) to invite the bot to your server. PokeCloud will create 2 channels upon joining your server. The channels will be at the very top of your channels list. Feel free to move them where ever you want them but be sure PokeCloud has `read` and `send` message permissions. See below for re-naming rules.
 
-1. **pokecloud-admin** - Used to edit server settings, create new data to save and receive important updates from the developer. 
-2. **view-nests-here** - Used to list, update and report nests. Everyone can READ MESSAGES in this channel however they can not SEND MESSAGES. To adjust to your server just edit the channels permissions.
+1. **pokecloud-admin** - Used to edit server settings, create new data to save and receive important updates from the developer. DO NOT RENAME THIS CHANNEL
+2. **view-nests-here** - Used to list, update and report nests. Everyone can READ MESSAGES in this channel however they can not SEND MESSAGES. To adjust to your server just edit the channels permissions. THIS CHANNEL CAN BE RENAMED.
 
 ## Server Settings
 
