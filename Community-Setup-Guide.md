@@ -38,3 +38,5 @@ Now that the role is set, you can grant it to users that you want to allow to us
 | --- | --- |
 | `$grant-admin-role @username` | Grants your servers bot admin role to the tagged user |
 | `$remove-admin-role @username` | Removes your servers bot admin role from the tagged user |
+
+### Now move on to the [nest guide](https://github.com/MrRecordHolder/pokecloud/wiki/Nest-Setup-Guide).
