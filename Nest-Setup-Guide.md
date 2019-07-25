@@ -29,11 +29,12 @@ If you notice above, once you create a nest, the message will be deleted after 3
 Upon creating the nest, PokeCloud will attempt to find directions automatically using the nest name, city and state. Once the link is clicked, the users current location will be used to generate instant directions. The users location is used solely by Google NOT PokeCloud.
 
 ### List Nest
-This is a very important step! Using this command inside your communities nest channel will list the nest you just created above. If you created multiple nests, you will have to list each nest. This command MUST be used in your communities nest channel only. Once listed, the id of the message will be saved in your nestSettings and this nest will be able to receive reports and updates. 
+This is a very important step! Using this command inside your communities nest channel will list the nest you just created above. If you created multiple nests, you will have to list each nest or run a command to list them all. These command MUST be used in your communities nest channel only. Once listed, the id of the message will be saved in your nestSettings and this nest will be able to receive reports and updates. 
 
 | Command | Description |
 | --- | --- |
 | `$list-nest pokecloud park` | Lists the nest Pokecloud Park in your communities nest channel |
+| `$list-all-nests` | Lists all nests created by your community in alphabetical order |
 
 ### Report Nest
 Use this command to report a Pokemon nesting at the nest you created and listed above. This command can NOT be used until you list the nest in your communities nest channel. The Pokemon being reported must exist and be able to nest in Pokemon GO.
