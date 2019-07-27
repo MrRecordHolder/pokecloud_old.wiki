@@ -3,7 +3,7 @@ Creates a new public nest that only this community can update/report. When creat
 
 **Usage:** `$create-nest <nest name>, [pokestops], [gyms], [spawns]`
 
-**Example:** `$cn hilton park, 5, ?, 7` creates a new nest called Hilton Park with 5 pokestops, ? gyms and 7 average spawns per visit/hour.
+**Example:** `$cn hilton park, 5, ?, 7` creates a new nest called Hilton Park with 5 pokestops, ? gyms and 7 average spawns per visit.
 
 **Permissions:** Administrator
 
