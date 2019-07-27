@@ -18,7 +18,7 @@ Creates a new public nest that only this community can update/report. When creat
 ### $delete-nest | $dn
 Delete an existing public nest created by this community. A nest can **not** be recovered once deleted.
 
-**Usage:** $delete-nest <nest name>
+**Usage:** `$delete-nest <nest name>`
 
 **Example:** `$dn hilton park` deletes Hilton Park from the database.
 
