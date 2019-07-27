@@ -25,3 +25,29 @@ Delete an existing public nest created by this community. A nest can **not** be 
 **Permissions:** Administrator
 
 **Channel:** Admin
+
+# Server Settings
+
+### $grant-admin-role | $gar
+
+**Usage:** `$grant-admin-role <@user>`
+
+**Example:** `$grant-admin-role @AshCatchem` grants AshCatchem the PokeCloud admin role set for this server.
+
+**Permissions:** Administrator
+
+**Channel:** Admin
+
+# Utilities
+
+### $help | $h
+
+**Usage:** `$help [command name]`
+
+**Example:** `$help` returns a list of all commands.
+
+**Example 2:** `$help create-nest` returns detailed help info for the command `create-nest`
+
+**Permissions:** Any
+
+**Channel:** Any
