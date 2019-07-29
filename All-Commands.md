@@ -68,7 +68,18 @@ Report a migration for all nests created by this server. All nests listed in the
 
 **Example:** `$repmig`
 
-**Permissions:** Administrator
+**Permissions:** Admin Role
+
+**Channel:** Nest
+
+### $report-nest| $rn
+Report a Pokemon nesting at a park created by this community.
+
+**Usage:** `$report-nest <nest name>, <pokemon>`
+
+**Example:** `$rn hilton park, pikachu` reports a Pikachu nest at Hilton Park.
+
+**Permissions:** Admin Role
 
 **Channel:** Nest
 
@@ -79,9 +90,25 @@ Revert a migration for all nests created by this server. This will revert all ne
 
 **Example:** `$revmig`
 
-**Permissions:** Administrator
+**Permissions:** Admin Role
 
 **Channel:** Nest
+
+### $search-nests| $sn
+Search the entire PokeCloud database.
+
+**Usage:** `$search-nest <argument>, <search term>`
+
+**Arguments:** `city` | `state` | `pokemon`
+
+**Example:** `$sn city, houston` returns all nests located in in a city "Houston"
+
+**Example 2:** `$sn pokemon, pikachu` returns all nests with reports of "Pikachu"
+
+**Permissions:** Any
+
+**Channel:** Any
+
 
 # Server Settings
 
@@ -90,6 +117,39 @@ Revert a migration for all nests created by this server. This will revert all ne
 **Usage:** `$grant-admin-role <@user>`
 
 **Example:** `$grant-admin-role @AshCatchem` grants AshCatchem the PokeCloud admin role set for this server.
+
+**Permissions:** Administrator
+
+**Channel:** Admin
+
+### $set-admin-channel | $sac
+Set a default channel for PokeCloud admin bot commands. This channel will also receive important updates about PokeCloud.
+
+**Usage:** `$set-admin-channel <channel id>`
+
+**Example:** `$sac 0000000000000` sets the admin channel id.
+
+**Permissions:** Administrator
+
+**Channel:** Admin
+
+### $set-admin-role | $sar
+Sets this servers default admin role that can interact with certain PokeCloud features. Only one role is allowed. Do __not__ use the @ symbol. Roles are case sensitive. 
+
+**Usage:** `$set-admin-role <Role name>`
+
+**Example:** `$sar Admin Team` sets the role "Admin Team" as the default PokeCloud admin role.
+
+**Permissions:** Administrator
+
+**Channel:** Admin
+
+### $set-city | $sc
+Sets this servers default city for creating new nests.
+
+**Usage:** `$set-city <city name>`
+
+**Example:** `$sc atlanta` sets the default city as "Atlanta" for this server.
 
 **Permissions:** Administrator
 
