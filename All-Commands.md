@@ -109,6 +109,27 @@ Search the entire PokeCloud database.
 
 **Channel:** Any
 
+### $update-nest | $un
+Responds with a new message to react to to update data on a specific nest created by this community.
+
+**Usage:** `$update-nest <nest name>`
+
+**Example:** `$un hilton park` responds with a new message to react on to update Hilton Park data.
+
+**Permissions:** Admin Role
+
+**Channel:** Nest
+
+### $view-nest | $vn
+Views all data saved on a specific nest created by this community.
+
+**Usage:** `$view-nest <nest name>`
+
+**Example:** `$vn hilton park` views all saved data on Hilton Park.
+
+**Permissions:** Any
+
+**Channel:** Any
 
 # Server Settings
 
@@ -152,6 +173,50 @@ Sets this servers default city for creating new nests.
 **Example:** `$sc atlanta` sets the default city as "Atlanta" for this server.
 
 **Permissions:** Administrator
+
+**Channel:** Admin
+
+### $set-nest-channel| $snc
+Sets this servers default nest channel.
+
+**Usage:** `$set-nest-channel <channel id>`
+
+**Example:** `$snc 0000000000` sets the default nest channel for this server.
+
+**Permissions:** Administrator
+
+**Channel:** Admin
+
+### $set-prerfix | $sprefix
+Sets this servers default prefix.
+
+**Usage:** `$set-prefix <prefix>`
+
+**Example:** `$sc ?` sets the default prefix as "?" for this server.
+
+**Permissions:** Administrator
+
+**Channel:** Admin
+
+### $set-state| $ss
+Sets this servers default state for creating new nests.
+
+**Usage:** `$set-state<full state name>`
+
+**Example:** `$ss georgia` sets the default state as "Georgia" for this server.
+
+**Permissions:** Admin Role
+
+**Channel:** Admin
+
+### $view-settings | $vs
+View all settings for this server.
+
+**Usage:** `$view-settings`
+
+**Example:** `$vs`
+
+**Permissions:** Admin Role
 
 **Channel:** Admin
 
