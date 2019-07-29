@@ -134,6 +134,7 @@ Views all data saved on a specific nest created by this community.
 # Server Settings
 
 ### $grant-admin-role | $gar
+Grant any member of this server admin access to PokeCloud features.
 
 **Usage:** `$grant-admin-role <@user>`
 
